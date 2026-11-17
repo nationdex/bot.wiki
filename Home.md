@@ -7,7 +7,7 @@ Nationdex 2026 (PND26) is a Discord bot where players catch, trade, gift and auc
 | If you want to... | Read |
 |---|---|
 | Run it on a PC, server or Raspberry Pi | [Install: Binaries](Install-Binaries) |
-| Run it on an Android phone (Termux + Proot-Distro) | [Install: Termux and Proot-Distro](Install-Termux-Proot) |
+| Run it on an Android phone (Termux + Proot-Distro; plain Termux does not work) | [Install: Termux and Proot-Distro](Install-Termux-Proot) |
 | Fill in `.env`, get the token, first start | [Configuration](Configuration) |
 | Keep it online 24/7 (systemd, backups, updates) | [Hosting](Hosting) |
 | Put the admin panel on your domain with HTTPS | [Nginx Guide](Nginx-Guide) |

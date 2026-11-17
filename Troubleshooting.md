@@ -33,6 +33,15 @@ The command ran but did not reply. Report the command name and the time in the [
 
 Known issue: the `/gift` confirmation message tries to disable its buttons after one minute and fails with `TypeError: comp.setDisabled is not a function`. The gift still works or is refused by its checks, but the old buttons remain clickable until the message is used or dismissed.
 
+## `curl: (6) Could not resolve host` on a phone
+
+The terminal app has no working DNS. See [DNS problems in the proot](Install-Termux-Proot#dns-problems-in-the-proot-curl-6-could-not-resolve-host). Other curl codes: `(7)` connection refused or blocked, `(28)` timeout (often IPv6 or MTU), `(60)` certificate or wrong clock.
+
+## Platforms that cannot run the binaries
+
+- **Plain Termux (Android):** no. Use [Proot-Distro](Install-Termux-Proot).
+- **iSH (iOS):** no. It emulates a 32-bit x86 system, and the binaries are 64-bit. A server or PC is needed. (If you only need a shell there, DNS needs a manual `nameserver` line in `/etc/resolv.conf`.)
+
 ## Panel
 
 | Symptom | Fix |
