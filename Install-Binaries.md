@@ -14,7 +14,7 @@ The [Releases page](https://github.com/nationdex/bot/releases) has one standalon
 
 Also download `SHA256SUMS.txt`.
 
-> Plain Termux and iSH cannot run these binaries. On Android use [Proot-Distro](Install-Termux-Proot).
+> Plain Termux cannot run these binaries. On Android use [Proot-Distro](Install-Termux-Proot).
 
 ## 2. Check the download
 

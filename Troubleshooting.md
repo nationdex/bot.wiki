@@ -39,8 +39,7 @@ The terminal app has no working DNS. See [DNS problems in the proot](Install-Ter
 
 ## Platforms that cannot run the binaries
 
-- **Plain Termux (Android):** no. Use [Proot-Distro](Install-Termux-Proot).
-- **iSH (iOS):** no. It emulates a 32-bit x86 system, and the binaries are 64-bit. A server or PC is needed. (If you only need a shell there, DNS needs a manual `nameserver` line in `/etc/resolv.conf`.)
+Plain Termux (Android) cannot run them. Use [Proot-Distro](Install-Termux-Proot).
 
 ## Panel
 
